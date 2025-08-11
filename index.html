@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ph Tube Practice</title>
+    <!-- daisy ui  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<style>
+    .active {
+        background-color: rgb(226, 21, 21);
+        color: white;
+    }
+</style>
+
+<body>
+
+    <header>
+
+        <nav class="md:w-10/12 flex justify-between items-center mt-6 shadow-md px-2 md:px-3 rounded-sm py-7 mx-auto ">
+
+            <div>
+                <img class="w-[100px] md:w-[150px]" src="assest/Logo.png" alt="">
+            </div>
+
+            <div>
+                <label class="input  border-gray-300  border-2">
+                    <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none"
+                            stroke="currentColor">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                        </g>
+                    </svg>
+                    <input id="search-value" type="search" class="grow font-semibold " placeholder="Search" />
+
+                </label>
+
+            </div>
+
+            <div>
+                <button id="sort-btn" class="btn bg-red-500 text-white md:py-5 md:px-7">Sort</button>
+            </div>
+
+        </nav>
+
+        <nav id="dynamic-btn" class="mt-10 mb-20 flex items-center gap-5 mx-auto w-10/12 justify-center">
+
+        </nav>
+
+    </header>
+
+    <main id="card-container" class="w-10/12 mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+
+
+    </main>
+
+    <!-- You can open the modal using ID.showModal() method -->
+    <button class="btn hidden" onclick="show-modal-container.showModal()">open modal</button>
+    <dialog id="show-modal-container" class="modal">
+        <div class="modal-box w-9/12 max-w-4xl">
+           <div id="modal-content" class="">
+
+           </div>
+            <div class="modal-action">
+                <form method="dialog">
+                    <!-- if there is a button, it will close the modal -->
+                    <button class="btn">Close</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
+
+
+    <script src="js/ph.js"></script>
+
+</body>
+
+</html>
